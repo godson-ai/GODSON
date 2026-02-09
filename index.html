@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godson Solar | Engineering Excellence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Godson<span>Solar</span></div>
+        <div class="nav-tag">Home Of Solutions</div>
+    </nav>
+
+    
+        
+    
+
+    <header class="hero">
+        <div class="video-container">
+            <video autoplay muted loop playsinline poster="fallback-image.jpg" class="hero-video">
+                <source src="https://media.istockphoto.com/id/1806331344/video/engineering-men-and-roof-with-installation-for-solar-panel-or-renewable-energy-outdoor-with.mp4?s=mp4-640x640-is&k=20&c=0c0lgcngiTg0YvP3YQwqcgA7zAM1TTQznk2JWoP6_gc=" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <div class="video-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="fade-in">Expert Solar Installation</h1>
+            <p class="fade-in">Sustainable. Reliable. Precision Engineered for the African Climate.</p>
+            <a href="#quote" class="btn-primary">Get a Free Quote</a>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2 class="reveal">Our Specialized Services</h2>
+        <div class="grid">
+            <div class="card reveal">
+                <span class="icon">🏘️</span>
+                <h3>Residential Setup</h3>
+                <p>Custom solar designs to eliminate reliance on the grid and drastically cut monthly costs.</p>
+            </div>
+            <div class="card reveal">
+                <span class="icon">🏭</span>
+                <h3>Industrial Solar</h3>
+                <p>Heavy-duty power solutions for factories and businesses requiring 100% uptime.</p>
+            </div>
+            <div class="card reveal">
+                <span class="icon">🔄</span>
+                <h3>System Maintenance</h3>
+                <p>Full system cleaning, inverter optimization, and battery health diagnostic reporting.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+        <h2 class="reveal">Completed Projects</h2>
+        <p class="reveal">High-performance installation delivered across Nigeria.</p>
+        <div class="grid gallery-grid">
+            <div class="gallery-item reveal">
+                <img src="abc.jpg" alt="Residential Install">
+                <div class="gallery-overlay">
+                    <h4>5KVA Residential System</h4>
+                    <p>Lagos, Nigeria</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="bcd.jpg" alt="Industrial Solar">
+                <div class="gallery-overlay">
+                    <h4>20KVA Industrial Backup</h4>
+                    <p>Ogun State</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="123.jpg" alt="Solar Maintenance">
+                <div class="gallery-overlay">
+                    <h4>Hybrid Inverter Setup</h4>
+                    <p>Abuja FCT</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section faq-section">
+        <h2 class="reveal">Common Questions</h2>
+        <div class="faq-container reveal">
+            <details>
+                <summary>How long does a standard installation take?</summary>
+                <p>For most residential homes, we complete the installation within 2 to 3 days depending on the complexity.</p>
+            </details>
+            <details>
+                <summary>Do you offer a warranty on your installation work?</summary>
+                <p>Yes. We offer a 1-year workmanship warranty on top of the manufacturer warranties for panels and batteries.</p>
+            </details>
+            <details>
+                <summary>Can I upgrade my system later?</summary>
+                <p>Absolutely. We design our systems to be modular, allowing you to add more panels or batteries as your energy needs grow.</p>
+            </details>
+        </div>
+    </section>
+
+    <section class="section testimonials">
+        <h2 class="reveal">Client Testimonials</h2>
+        <div class="grid">
+            <div class="testimonial-card reveal">
+                <p>"Godson Solar transformed our power supply. We haven't used a generator in months. Their engineering precision is unmatched!"</p>
+                <span class="client-name">- Mr. Adenuga, Lagos</span>
+            </div>
+            <div class="testimonial-card reveal">
+                <p>"Professional, punctual, and very knowledgeable. The maintenance plan keeps our system running at peak efficiency."</p>
+                <span class="client-name">- Sarah O., Abuja</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote" class="section">
+        <div class="contact-container reveal">
+            <h2>Contact Us</h2>
+            <p>Submit your details below to receive a professional assessment.</p>
+            
+            <form action="https://formspree.io/f/xzdapadj" method="POST">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="tel" name="phone" placeholder="Phone Number" required>
+                <textarea name="details" rows="5" placeholder="Tell me about your site requirements (Location, load size, etc.)..." required></textarea>
+                <button type="submit" class="btn-submit">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <a href="https://wa.me/2349153221959" class="whatsapp-float" target="_blank">
+        <span>Chat with us</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA">
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Godson Solar Installation | Lagos, Nigeria</p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
